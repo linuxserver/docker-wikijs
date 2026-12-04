@@ -1389,7 +1389,7 @@ set-value                                           2.0.1             npm
 setimmediate                                        1.0.5             npm                      
 setprototypeof                                      1.2.0             npm                      
 sha.js                                              2.4.12            npm                      
-shadow                                              4.18.0-r1         apk                      
+shadow                                              4.20.4-r0         apk                      
 shebang-command                                     2.0.0             npm                      
 shebang-regex                                       3.0.0             npm                      
 side-channel                                        1.1.1             npm                      
@@ -1651,4 +1651,4 @@ zen-observable                                      0.8.15            npm
 zen-observable-ts                                   0.8.21            npm                      
 zen-observable-ts                                   1.2.5             npm                      
 zlib                                                1.4-r0            apk                      
-zstd-libs                                           1.5.7-r2          apk                      
+zstd-libs                                           1.6.0-r1          apk                      
