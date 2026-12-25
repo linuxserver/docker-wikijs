@@ -339,7 +339,7 @@ anynum                                              1.0.1             npm
 apache-arrow                                        21.2.0            npm                      
 apg-conv-api                                        1.0.1             npm                      
 apg-lib                                             3.2.0             npm                      
-apk-tools                                           3.0.12-r0         apk                      
+apk-tools                                           3.0.13-r0         apk                      
 apollo-cache-control                                0.15.0            npm                      
 apollo-datasource                                   0.10.0            npm                      
 apollo-fetch                                        0.7.0             npm                      
@@ -452,8 +452,8 @@ buildcheck                                          0.0.7             npm
 bunyan                                              1.8.15            npm                      
 busboy                                              0.2.14            npm                      
 busboy                                              0.3.1             npm                      
-busybox                                             1.37.0-r32        apk                      
-busybox-binsh                                       1.37.0-r32        apk                      
+busybox                                             1.37.0-r35        apk                      
+busybox-binsh                                       1.37.0-r35        apk                      
 bytes                                               3.1.2             npm                      
 c-ares                                              1.34.9-r0         apk                      
 ca-certificates                                     20261020-r0       apk                      
@@ -946,7 +946,7 @@ ldap-filter                                         0.3.3             npm
 ldapauth-fork                                       5.0.5             npm                      
 ldapjs                                              2.3.3             npm                      
 levn                                                0.3.0             npm                      
-libapk                                              3.0.12-r0         apk                      
+libapk                                              3.0.13-r0         apk                      
 libattr                                             2.5.2-r2          apk                      
 libbsd                                              0.12.2-r0         apk                      
 libcrypto3                                          3.5.10-r0         apk                      
@@ -1438,7 +1438,7 @@ ssh2                                                1.11.0            npm
 ssh2                                                1.17.0            npm                      
 ssh2-promise                                        1.0.3             npm                      
 sshpk                                               1.18.0            npm                      
-ssl_client                                          1.37.0-r32        apk                      
+ssl_client                                          1.37.0-r35        apk                      
 ssri                                                13.0.1            npm                      
 ssri                                                8.0.1             npm                      
 stack-trace                                         0.0.10            npm                      
